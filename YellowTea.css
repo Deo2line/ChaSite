@@ -91,7 +91,7 @@ p {
   overflow-wrap: break-word;
 }
 
-nav {
+img {
   float: right;                /* текст обтекает картинку */
   width: 320px;
   max-width: 40%;
@@ -101,7 +101,7 @@ nav {
 
 /* на телефонах картинка идёт отдельным блоком */
 @media (max-width: 700px) {
-  nav img {
+  img {
     float: none;
     display: block;
     width: 100%;
