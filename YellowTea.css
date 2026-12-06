@@ -66,46 +66,10 @@ header {
   border-bottom: 3px solid #777; /* полоса-разделитель */
 }
 
-h1 {
-  max-width: 900px;            /* ограничиваем ширину всего блока */
-  margin: 0 auto;
-  padding: 0 20px;
-}
-
-h1 {
-  text-align: left;            /* заголовок слева, как в Википедии */
-  font-size: 2rem;
-  font-weight: 600;
-  margin-bottom: 0.8em;
-  padding-bottom: 0.3em;
-  border-bottom: 1px solid #3a3a3a;
+h1, p {
+  text-transform: none;
 }
 
 p {
-  text-align: left;            /* вместо justify */
-  font-size: 16px;
-  line-height: 1.6;            /* комфортный межстрочный интервал */
-  margin: 0 0 1em;             /* отступ между абзацами вместо пустых строк */
-  color: #d8d8d8;              /* чуть мягче, чем чисто белый */
-  hyphens: auto;               /* аккуратные переносы слов */
-  overflow-wrap: break-word;
-}
-
-img {
-  float: right;                /* текст обтекает картинку */
-  width: 320px;
-  max-width: 40%;
-  margin: 0 0 1em 1.5em;       /* отступ от текста слева и снизу */
-  border-radius: 4px;
-}
-
-/* на телефонах картинка идёт отдельным блоком */
-@media (max-width: 700px) {
-  img {
-    float: none;
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    margin: 0 0 1em;
-  }
+  margin: 0 0 0.5em;
 }
