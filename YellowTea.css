@@ -74,9 +74,4 @@ p {
   margin: 0 0 0.5em;
 }
 
-p {
-  max-width: 65ch;     /* примерно 65 символов в строке */
-  text-align: left;    /* без растягивания по ширине */
-  line-height: 1.6;
-  margin: 0 0 1em;
-}
+
